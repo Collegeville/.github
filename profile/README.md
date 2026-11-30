@@ -15,6 +15,7 @@ Short daily puzzles, each a small gym for a skill that matters more as AI change
 | [UDXFables](https://collegeville.github.io/UDXFables/) | Who is it for, and what do they need right now? User and developer experience for the people and agents who build and use software. | Live |
 | [EarFables](https://collegeville.github.io/EarFables/) | Hear the tune, find the score: a short melody plays, and you pick the score that matches. | Live |
 | [ClapFables](https://collegeville.github.io/ClapFables/) | Hear the rhythm, find the score: two bars are clapped, and you pick the written rhythm that matches. | Live |
+| ResearchFables | Is the result, the study, or the citation what it seems? Keep research judgment sharp: statistics, study design, fair studies, sources, and AI's role in research. | In progress |
 
 More are on the way.
 
