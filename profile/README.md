@@ -13,6 +13,7 @@ Short daily puzzles, each a small gym for a skill that matters more as AI change
 | [ScaleFables](https://collegeville.github.io/ScaleFables/) | How does it grow, and how does it speed up? Build the instinct for how code scales. | Live |
 | [TestFables](https://collegeville.github.io/TestFables/) | When can you trust a green checkmark? What would this test catch, and what would slip through? | Live |
 | [UDXFables](https://collegeville.github.io/UDXFables/) | Who is it for, and what do they need right now? User and developer experience for the people and agents who build and use software. | Live |
+| [EpsilonFables](https://collegeville.github.io/EpsilonFables/) | How many digits can you trust? Floating point, conditioning, stability and convergence, one object a day. | Live |
 | [EarFables](https://collegeville.github.io/EarFables/) | Hear the tune, find the score: a short melody plays, and you pick the score that matches. | Live |
 | [ClapFables](https://collegeville.github.io/ClapFables/) | Hear the rhythm, find the score: two bars are clapped, and you pick the written rhythm that matches. | Live |
 | [ResearchFables](https://collegeville.github.io/ResearchFables/) | Is the result, the study, or the citation what it seems? Keep research judgment sharp: statistics, study design, fair studies, sources, and AI's role in research. | Live |
