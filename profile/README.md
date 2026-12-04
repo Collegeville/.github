@@ -15,6 +15,7 @@ Short daily puzzles, each a small gym for a skill that matters more as AI change
 | [TestFables](https://collegeville.github.io/TestFables/) | When can you trust a green checkmark? What would this test catch, and what would slip through? | Live |
 | [UDXFables](https://collegeville.github.io/UDXFables/) | Who is it for, and what do they need right now? User and developer experience for the people and agents who build and use software. | Live |
 | [EpsilonFables](https://collegeville.github.io/EpsilonFables/) | How many digits can you trust? Floating point, conditioning, stability and convergence, one object a day. | Live |
+| [VnVFables](https://collegeville.github.io/VnVFables/) | Verification and validation: can you trust what the code produced? Tests, convergence, validation, reproducibility and provenance for research software. | Live |
 | [EarFables](https://collegeville.github.io/EarFables/) | Hear the tune, find the score: a short melody plays, and you pick the score that matches. | Live |
 | [ClapFables](https://collegeville.github.io/ClapFables/) | Hear the rhythm, find the score: two bars are clapped, and you pick the written rhythm that matches. | Live |
 | [ChordFables](https://collegeville.github.io/ChordFables/) | Hear the harmony, find the score: a short chord progression plays, and you pick the score that matches. | Live |
