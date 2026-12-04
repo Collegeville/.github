@@ -4,7 +4,7 @@ Learning and working as computing advances. Collegeville applies the scientific 
 
 ## The Fables games
 
-Short daily puzzles, each a small gym for a skill that matters more as AI changes our work. Most keep sharp the skills AI now does quickly, so we keep the judgment to check its work. UDXFables trains user and developer experience, which grows in importance as AI automates the mechanics of building software. EarFables and ClapFables train the musician's ear and eye, so people can check the music AI now writes and transcribes.
+Short daily puzzles, each a small gym for a skill that matters more as AI changes our work. Most keep sharp the skills AI now does quickly, so we keep the judgment to check its work. UDXFables trains user and developer experience, which grows in importance as AI automates the mechanics of building software. EarFables, ClapFables and ChordFables train the musician's ear and eye, so people can check the music AI now writes and transcribes.
 
 | Game | What it trains | Status |
 | --- | --- | --- |
@@ -16,6 +16,7 @@ Short daily puzzles, each a small gym for a skill that matters more as AI change
 | [EpsilonFables](https://collegeville.github.io/EpsilonFables/) | How many digits can you trust? Floating point, conditioning, stability and convergence, one object a day. | Live |
 | [EarFables](https://collegeville.github.io/EarFables/) | Hear the tune, find the score: a short melody plays, and you pick the score that matches. | Live |
 | [ClapFables](https://collegeville.github.io/ClapFables/) | Hear the rhythm, find the score: two bars are clapped, and you pick the written rhythm that matches. | Live |
+| [ChordFables](https://collegeville.github.io/ChordFables/) | Hear the harmony, find the score: a short chord progression plays, and you pick the score that matches. | Live |
 | [ResearchFables](https://collegeville.github.io/ResearchFables/) | Is the result, the study, or the citation what it seems? Keep research judgment sharp: statistics, study design, fair studies, sources, and AI's role in research. | Live |
 | InsightFables | What the research shows about people, beyond what we assume. First up, In Their Shoes: understanding ADHD and dyslexia. | In progress |
 
