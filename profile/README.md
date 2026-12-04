@@ -9,6 +9,7 @@ Short daily puzzles, each a small gym for a skill that matters more as AI change
 | Game | What it trains | Status |
 | --- | --- | --- |
 | [DataFables](https://collegeville.github.io/DataFables/) | A daily data-cleaning puzzle: find what's wrong with the table, or decide that nothing is. | Live |
+| [SequelFables](https://collegeville.github.io/SequelFables/) | Read the query, predict the rows: what a SQL query really returns, and whether it answers the question asked. | Live |
 | [CodeFables](https://collegeville.github.io/CodeFables/) | Read short Python snippets, predict what they do, and spot what's wrong. | Live |
 | [ScaleFables](https://collegeville.github.io/ScaleFables/) | How does it grow, and how does it speed up? Build the instinct for how code scales. | Live |
 | [TestFables](https://collegeville.github.io/TestFables/) | When can you trust a green checkmark? What would this test catch, and what would slip through? | Live |
