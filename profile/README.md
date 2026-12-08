@@ -21,12 +21,12 @@ Short daily puzzles, each a small gym for a skill that matters more as AI change
 | [ChordFables](https://collegeville.github.io/ChordFables/) | Hear the harmony, find the score: a short chord progression plays, and you pick the score that matches. | Live |
 | [ResearchFables](https://collegeville.github.io/ResearchFables/) | Is the result, the study, or the citation what it seems? Keep research judgment sharp: statistics, study design, fair studies, sources, and AI's role in research. | Live |
 | [ChanceFables](https://collegeville.github.io/ChanceFables/) | Is it as likely as it looks? Counting outcomes, "at least one", independence, expected value and Bayes. | Live |
-| LimitFables | Limits, derivatives and integrals, and the classic slips: the chain rule's missing factor, the forgotten + C, 0/0. | In progress |
-| MatrixFables | Products, determinants, rank, inverses and eigenvalues, and why AB isn't BA. | In progress |
-| LogicFables | Negations, if-then, counting, sums and the pigeonhole principle. | In progress |
-| BalanceFables | Keep both sides balanced: equations, inequalities and expressions, and the mistakes that tip them. | In progress |
-| GraphFables | Functions, graphs, shifts, inverses, exponentials and logs. | In progress |
-| AngleFables | Angles, triangles, circles, similarity and the unit circle. | In progress |
+| [LimitFables](https://collegeville.github.io/LimitFables/) | Limits, derivatives and integrals, and the classic slips: the chain rule's missing factor, the forgotten + C, 0/0. | Live |
+| [MatrixFables](https://collegeville.github.io/MatrixFables/) | Products, determinants, rank, inverses and eigenvalues, and why AB isn't BA. | Live |
+| [LogicFables](https://collegeville.github.io/LogicFables/) | Negations, if-then, counting, sums and the pigeonhole principle. | Live |
+| [BalanceFables](https://collegeville.github.io/BalanceFables/) | Keep both sides balanced: equations, inequalities and expressions, and the mistakes that tip them. | Live |
+| [GraphFables](https://collegeville.github.io/GraphFables/) | Functions, graphs, shifts, inverses, exponentials and logs. | Live |
+| [AngleFables](https://collegeville.github.io/AngleFables/) | Angles, triangles, circles, similarity and the unit circle. | Live |
 | InsightFables | What the research shows about people, beyond what we assume. First up, In Their Shoes: understanding ADHD and dyslexia. | In progress |
 
 More are on the way.
