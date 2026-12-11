@@ -27,7 +27,6 @@ Short daily puzzles, each a small gym for a skill that matters more as AI change
 | [BalanceFables](https://collegeville.github.io/BalanceFables/) | Keep both sides balanced: equations, inequalities and expressions, and the mistakes that tip them. | Live |
 | [GraphFables](https://collegeville.github.io/GraphFables/) | Functions, graphs, shifts, inverses, exponentials and logs. | Live |
 | [AngleFables](https://collegeville.github.io/AngleFables/) | Angles, triangles, circles, similarity and the unit circle. | Live |
-| InsightFables | What the research shows about people, beyond what we assume. First up, In Their Shoes: understanding ADHD and dyslexia. | In progress |
 | [CatchFables](https://collegeville.github.io/CatchFables/) | For children about 5 to 12: a friendly robot answers questions; is it right? Spot wrong answers, nonsense and made-up facts. | Live |
 | [TeachFables](https://collegeville.github.io/TeachFables/) | For children about 5 to 12: give a robot clear directions, teach it with good examples, ask good questions and find patterns. | Live |
 | [FairFables](https://collegeville.github.io/FairFables/) | For children about 5 to 12: keep private things private, be fair and kind, and be honest about a robot's help. | Live |
