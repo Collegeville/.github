@@ -31,6 +31,12 @@ Short daily puzzles, each a small gym for a skill that matters more as AI change
 | [CatchFables](https://collegeville.github.io/CatchFables/) | For children about 5 to 12: a friendly robot answers questions; is it right? Spot wrong answers, nonsense and made-up facts. | Live |
 | [TeachFables](https://collegeville.github.io/TeachFables/) | For children about 5 to 12: give a robot clear directions, teach it with good examples, ask good questions and find patterns. | Live |
 | [FairFables](https://collegeville.github.io/FairFables/) | For children about 5 to 12: keep private things private, be fair and kind, and be honest about a robot's help. | Live |
+| [GitFables](https://collegeville.github.io/GitFables/) | What does git really do? See a commit history and some commands, and pick the picture git will draw next: branches, merges, rebases, resets and recovering from mistakes. | Live |
+| [ChartFables](https://collegeville.github.io/ChartFables/) | Is the picture telling the truth about the numbers? Read charts, figures and tables: honest scales, the right chart, error bars, and maps that count or compare. | Live |
+| [SecurityFables](https://collegeville.github.io/SecurityFables/) | Is it safe, or does it only look safe? Spot phishing, choose passwords and sign-in methods, read where a link really goes, and tell real risks from imagined ones. | Live |
+| [EthicsFables](https://collegeville.github.io/EthicsFables/) | Is it right, and what do the standards say? The ethics of AI and of professional work: fairness, privacy, accountability, transparency, authorship and research integrity. | Live |
+| [FermiFables](https://collegeville.github.io/FermiFables/) | About how many? Estimate to the nearest power of ten from a few rough facts, and learn the slips that throw an answer off by a thousand. | Live |
+| [CheckFables](https://collegeville.github.io/CheckFables/) | Is the AI's answer right? Catch the total that doesn't add up, the citation that doesn't exist, the summary that dropped a condition, and the advice missing its caveat. | Live |
 
 More are on the way.
 
