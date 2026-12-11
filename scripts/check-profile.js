@@ -42,7 +42,7 @@ async function main() {
     console.error(`The profile README is missing: ${missing.map((g) => g.name).join(', ')}. Add a row for each to the table in profile/README.md, linking live games to ${SITE}<url>.`);
     process.exit(1);
   }
-  console.log(`Profile README lists all ${games.filter((g) => g.status !== 'planned').length} live and in-progress games.`);
+  console.log(`Profile README lists all ${games.filter((g) => g.status === 'live' || g.status === 'in-progress').length} live and in-progress games.`);
 }
 
 module.exports = { parseCatalog, missingFrom };
